@@ -1,0 +1,12 @@
+## Test websites
+
+For each:
+* https://justinbesterportfolio.xp3.biz/ (from [#28](https://github.com/rugk/website-dark-mode-switcher/issues/28))
+* https://emojipedia.org/
+* https://duckduckgo.com/
+* https://pinafore.social/
+* https://bugzilla.mozilla.org/home
+* https://adrianroselli.com/
+* https://cdpn.io/aardrian/debug/NmoQdN
+
+**Expected result:** Shown in dark style (black background etc.)
