@@ -5,6 +5,7 @@ For each:
 * https://emojipedia.org/
 * https://duckduckgo.com/
 * https://pinafore.social/
+* https://webkit.org/ (functional mode does not work here)
 * https://bugzilla.mozilla.org/home
 * https://adrianroselli.com/
 * https://cdpn.io/aardrian/debug/NmoQdN
