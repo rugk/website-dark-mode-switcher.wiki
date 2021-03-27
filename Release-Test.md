@@ -11,6 +11,8 @@ For each:
    **Expected result:** Shown in dark style (black background etc.)
 5. Move to the next website.
 
+Step 3 and 4 may only work on sites that implement these features. (TODO: mark them below)
+
 Feel free to try navigating these websites additionally and move from one to another in the same tab.
 
 List:
@@ -23,3 +25,4 @@ List:
 * https://adrianroselli.com/
 * https://cdpn.io/aardrian/debug/NmoQdN
 * https://open-fixture-library.org/ (from [#30](https://github.com/rugk/website-dark-mode-switcher/issues/30))
+* https://twitter.com/rugkme
