@@ -1,6 +1,19 @@
 ## Test websites
 
 For each:
+0. Enable add-on dark mode.
+1. Open a new empty tab.
+2. Open website in that tab.  
+   **Expected result:** Shown in dark style (black background etc.)
+3. Disable dark mode in the add-on by clicking on the favicon.   
+   **Expected result:** Shown in default style again (white background etc.)
+4. Enable dark mode in the add-on by clicking on the favicon, again.   
+   **Expected result:** Shown in dark style (black background etc.)
+5. Move to the next website.
+
+Feel free to try navigating these websites additionally and move from one to another in the same tab.
+
+List:
 * https://justinbesterportfolio.xp3.biz/ (from [#28](https://github.com/rugk/website-dark-mode-switcher/issues/28))
 * https://emojipedia.org/
 * https://duckduckgo.com/
@@ -10,5 +23,3 @@ For each:
 * https://adrianroselli.com/
 * https://cdpn.io/aardrian/debug/NmoQdN
 * https://open-fixture-library.org/ (from [#30](https://github.com/rugk/website-dark-mode-switcher/issues/30))
-
-**Expected result:** Shown in dark style (black background etc.)
