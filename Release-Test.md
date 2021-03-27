@@ -9,5 +9,6 @@ For each:
 * https://bugzilla.mozilla.org/home
 * https://adrianroselli.com/
 * https://cdpn.io/aardrian/debug/NmoQdN
+* https://open-fixture-library.org/ (from [#30](https://github.com/rugk/website-dark-mode-switcher/issues/30))
 
 **Expected result:** Shown in dark style (black background etc.)
