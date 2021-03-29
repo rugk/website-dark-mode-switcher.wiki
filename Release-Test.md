@@ -11,7 +11,7 @@ For each:
    **Expected result:** Shown in dark style (black background etc.)
 5. Move to the next website.
 
-Step 3 and 4 may only work on sites that implement these features. (TODO: mark them below)
+Step 3 and 4 may only work on sites that implement these features.
 
 Feel free to try navigating these websites additionally and move from one to another in the same tab.
 
@@ -19,7 +19,8 @@ List:
 * https://justinbesterportfolio.xp3.biz/ (from [#28](https://github.com/rugk/website-dark-mode-switcher/issues/28))
 * https://emojipedia.org/
 * https://duckduckgo.com/
-* https://pinafore.social/
+* https://pinafore.social/  
+   Switching on the site itself does not work.
 * https://webkit.org/ (functional mode does not work here)
 * https://bugzilla.mozilla.org/home
 * https://adrianroselli.com/
