@@ -27,3 +27,4 @@ List:
 * https://cdpn.io/aardrian/debug/NmoQdN
 * https://open-fixture-library.org/ (from [#30](https://github.com/rugk/website-dark-mode-switcher/issues/30))
 * https://twitter.com/rugkme
+* https://septatrix.github.io/cpython-dark-docs/
