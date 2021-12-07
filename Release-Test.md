@@ -28,4 +28,4 @@ List:
 * https://open-fixture-library.org/ (from [#30](https://github.com/rugk/website-dark-mode-switcher/issues/30))
 * https://twitter.com/rugkme
 * https://septatrix.github.io/cpython-dark-docs/
-* https://ar.al/
+* https://ar.al/ (from [#39](https://github.com/rugk/website-dark-mode-switcher/issues/39))
