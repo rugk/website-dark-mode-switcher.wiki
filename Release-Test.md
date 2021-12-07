@@ -32,3 +32,4 @@ List:
 * https://nl.hardware.info/ (from [#31](https://github.com/rugk/website-dark-mode-switcher/issues/31))
 * https://jsfiddle.net/uef8gdcy/4/ (from [#24](https://github.com/rugk/website-dark-mode-switcher/issues/24))
 * https://jsfiddle.net/u3ojw2vc/2/ (from [#16](https://github.com/rugk/website-dark-mode-switcher/issues/16))
+* https://vinorodrigues.github.io/bootstrap-dark-5/examples/cheatsheet-dark.html (from [#40](https://github.com/rugk/website-dark-mode-switcher/issues/40))
